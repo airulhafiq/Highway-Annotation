@@ -1,0 +1,69 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "AES"
+    },
+    {
+      "id": 1,
+      "name": "Banner"
+    },
+    {
+      "id": 2,
+      "name": "Billboard"
+    },
+    {
+      "id": 3,
+      "name": "Cone"
+    },
+    {
+      "id": 4,
+      "name": "Emergency Phone"
+    },
+    {
+      "id": 5,
+      "name": "LED Screen"
+    },
+    {
+      "id": 6,
+      "name": "Lampu Jalan"
+    },
+    {
+      "id": 7,
+      "name": "Pembahagi Jalan Fly Over"
+    },
+    {
+      "id": 8,
+      "name": "Pole"
+    },
+    {
+      "id": 9,
+      "name": "Signboard"
+    },
+    {
+      "id": 10,
+      "name": "Speed Breaker"
+    },
+    {
+      "id": 11,
+      "name": "TNB DB"
+    },
+    {
+      "id": 12,
+      "name": "Teduhan Rider"
+    },
+    {
+      "id": 13,
+      "name": "Tol"
+    },
+    {
+      "id": 14,
+      "name": "Traffic Light"
+    }
+  ],
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
