@@ -1,61 +1,59 @@
-# PLUS Highway Data Annotation
+#  Highway Data Annotation
 
-This project focuses on the **data annotation of PLUS highway visual data** for road-related objects and conditions using image labeling tools. The annotated dataset will be used for training and evaluating machine learning models in the context of smart highway monitoring, infrastructure maintenance, and traffic analysis.
+This project focuses on the **data annotation of  highway equipments visual data** for highway equipments using image labeling tools. The annotated dataset will be used for training and evaluating machine learning models in the context of smart highway monitoring, infrastructure maintenance, and traffic analysis.
 
 ## 📁 Project Overview
 
 This repository contains:
 
-- Images captured along the PLUS highway
-- Annotations created using Roboflow (bounding boxes, classes)
+- Images captured along the  highway
+- Annotations created using Labelstudio (bounding boxes, classes)
 - Exported dataset in YOLO format
-- Documentation of the annotation process
-- Guidelines for future training and deployment of object detection models
 
 ## 🧠 Objective
 
-To annotate a comprehensive dataset of PLUS highway images with relevant objects and road conditions to support AI development for:
+To annotate a comprehensive dataset of highway images with relevant objects and road conditions to support AI development for:
 
-- Traffic and vehicle detection
-- Road infrastructure monitoring
+- Highway equipments monitoring
 - Highway asset management
 - Smart surveillance systems
 
 ## 🛠️ Tools Used
 
-- **Roboflow** – for image annotation and dataset export
-- **Python** – for future training scripts and model deployment
-- **Git** – for version control
-- **GitHub** – for collaboration and repository management
+- **LabelStudio** – for image annotation and dataset export
 
 ## 📌 Folder Structure
 
 ```
 
-PLUS-Highway-Annotation/
-│
-├── images/                 # Raw and annotated images
-├── annotations/            # Annotation files (YOLO format)
-├── exports/                # Exported dataset versions (YOLO, VOC, COCO)
-├── docs/                   # Documentation and process logs
-├── scripts/                # (Optional) Training and preprocessing scripts
-└── README.md               # Project documentation (this file)
+├── images/ # Contains all raw input images for annotation
+├── labels/ # YOLO-style annotation files for each image
+├── classes.txt # List of all class labels used during annotation
+├── labels.cache # Cached metadata from the labeling tool 
+├── notes.json # Notes and metadata regarding annotation, class usage, or special considerations
+└── README.md # Project overview and documentation
 
 ```
 
 ## 🧾 Annotation Classes
 
-Example classes annotated in this project (customize as needed):
+This dataset includes the following object classes:
 
-- car
-- motorcycle
-- truck
-- bus
-- road sign
-- lane marking
-- pothole
-- barrier
-- road debris
+- AES  
+- Banner  
+- Billboard  
+- Cone  
+- Emergency Phone  
+- LED Screen  
+- Lampu Jalan  
+- Pembahagi Jalan Fly Over  
+- Pole  
+- Signboard  
+- Speed Breaker  
+- TNB DB  
+- Teduhan Rider  
+- Tol  
+- Traffic Light
 
 ## 🧭 Future Work
 
@@ -64,6 +62,3 @@ Example classes annotated in this project (customize as needed):
 - Evaluation and deployment in real-time highway monitoring systems
 
 ---
-
-> 🛣️ This project contributes to the development of intelligent road infrastructure systems under the PLUS smart highway initiative.
-```
